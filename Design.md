@@ -1,0 +1,1 @@
+This project will target people that like shibas, cats, or birds. They will be able to search for any number of random pics of one of these animals at a time. If you are a logged in user, you can keep a gallery of your favorite pics, like and comment on pics, and follow other people to see their favorite pics. Datasource will be from http://shibe.online/
