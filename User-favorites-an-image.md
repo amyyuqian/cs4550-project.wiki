@@ -1,0 +1,1 @@
+Login or register, search for an image in the image searcher, click on the image when it shows up, then press favorite on the following page.
