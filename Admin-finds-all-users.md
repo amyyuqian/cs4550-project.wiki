@@ -1,0 +1,1 @@
+Login as admin/admin, go to profile page and click admin controls. List of users should show up
