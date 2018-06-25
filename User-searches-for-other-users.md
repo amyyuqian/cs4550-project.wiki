@@ -1,0 +1,1 @@
+On the home page, type the letter `a` into the search box, then press enter. A list of users with the letter `a` in their username should show up.
