@@ -1,0 +1,1 @@
+Login or register. Then, navigate to the home page. Begin typing any letter into the search box, such as `a`, then press enter. Click on any user that comes up on the results page. Click the follow button, then navigate to your profile to see them show up under your Following section.
