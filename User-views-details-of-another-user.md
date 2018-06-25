@@ -1,0 +1,1 @@
+After searching for a user, click on one of the users in the list. A profile page with their first and last name (if they have them), their username, and the option to follow/unfollow them should show up.
