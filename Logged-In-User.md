@@ -1,0 +1,1 @@
+A logged in user can do everything that an anonymous user can do, plus they can view their profile and edit it.
