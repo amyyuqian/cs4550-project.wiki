@@ -1,0 +1,1 @@
+Login as admin/admin, navigate to profile page and click admin controls, then click on the `X` button next to a user.
