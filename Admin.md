@@ -1,0 +1,1 @@
+An admin can do everything that a logged in user can do, plus they can visit the Admin Controls page via the profile page, where they can see all registered users and can delete them.
