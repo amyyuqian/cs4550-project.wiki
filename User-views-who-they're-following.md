@@ -1,0 +1,1 @@
+Login or register, search for another user and follow them, then navigate to your own profile page to see them up under following.
