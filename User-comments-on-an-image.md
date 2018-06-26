@@ -1,0 +1,1 @@
+Login/register, navigate to the page of any image, then enter a comment in the text box and submit
